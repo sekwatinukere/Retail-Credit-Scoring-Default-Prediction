@@ -125,6 +125,3 @@ credit-scoring-project/
 - Siddiqi, N. (2006). *Credit Risk Scorecards*. Wiley.
 - Thomas, L., Edelman, D., Crook, J. (2002). *Credit Scoring and Its Applications*. SIAM.
 - Lessmann, S., et al. (2015). Benchmarking state-of-the-art classification algorithms for credit scoring. *European Journal of Operational Research*.
-
-## License
-MIT — see [`LICENSE`](LICENSE).
